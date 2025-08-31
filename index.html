@@ -13,20 +13,20 @@
     <fieldset> 
         <legend> Dados Gerais </legend>
         <label for="nome"> Nome: </label> 
-        <input type="text" maxlength="50" id="nome" />     
+        <input type="text" maxlength="50" name="nome" />     
 
         <label for="data_nascimento"> Data de Nascimento: </label>
-        <input type="text" id="data_nascimento" minlength="10" maxlength="10" placeholder="dd/mm/aaaa" autofocus  />
+        <input type="text" name="data_nascimento" minlength="10" maxlength="10" placeholder="dd/mm/aaaa" autofocus  />
 
         <label for="cpf"> CPF: </label>
-        <input type="text" minlength="14" maxlength="14" required id="cpf" placeholder="449.314.674-58" \>
+        <input type="text" minlength="14" maxlength="14" required name="cpf" placeholder="449.314.674-58" \>
      </fieldset>      
      
      <fieldset>
         <legend> Endereço </legend>
 
         <label for="tipo_endereco"> Tipo: </label>
-        <select id="tipo_endereco" required>  
+        <select name="tipo_endereco" required>  
             <option value="" disabled selected hidden> Selecione </option>
             <option value="rua"> Rua </option>
             <option value="avenida"> Avenida </option>
@@ -36,19 +36,19 @@
         <input type="text" maxlength="50" required id="logradouro" placeholder="Rua..."> 
 
         <label for="numero_endereco"> Número: </label>
-        <input type="text" maxlength="6" required id="numero_endereco"\>
+        <input type="text" maxlength="6" required name="numero_endereco"\>
 
         <label for="complemento_endereco"> Complemento:</label>
-        <input type="text" maxlength="30" required id="complemento_endereco" 
+        <input type="text" maxlength="30" required name="complemento_endereco" 
 
         <label for="Bairro"> Bairro: </label> 
-        <input type="text" maxlength="20" id="Bairro" required \>
+        <input type="text" maxlength="20" name="Bairro" required \>
      </fieldset>
 
      <fieldset> 
         <legend> Fale conosco </legend>
         <label for="msg"> Mensagem: </label> 
-        <textarea type="text" id="msg" maxlength="100">     
+        <textarea type="text" name="msg" maxlength="100">     
         </textarea>
      </fieldset>
 
